@@ -13,7 +13,7 @@ Daily-built tools that improve Agentic AI workflows. One tool per day, every day
 
 | Day | Tool | Status | Description |
 |-----|------|--------|-------------|
-| 001 | agent-ping | 🔄 Pending | Health check CLI for OpenClaw/Ollama/Gateway |
+| 001 | agent-ping | ✅ Built | Health check CLI for OpenClaw/Ollama/Gateway/CDP/System |
 
 *(Updated daily by the Lisa-Nyx-Kael build cycle)*
 
